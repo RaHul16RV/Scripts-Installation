@@ -76,39 +76,6 @@ Example:
 sudo bash install.sh
 ```
 
----
-
-## 📂 Project Structure
-
-```text
-Scripts-Installation/
-│
-├── install.sh
-├── setup.sh
-├── dependencies.sh
-├── tools/
-│   ├── tool1.sh
-│   └── tool2.sh
-│
-└── README.md
-```
-
----
-
-## 📖 Available Scripts
-
-| 📄 Script | 📝 Description |
-|------------|----------------|
-| install.sh | Installs required packages |
-| setup.sh | Configures system settings |
-| dependencies.sh | Installs dependencies |
-| tool1.sh | Utility script |
-| tool2.sh | Additional helper script |
-
-> Update the table according to your repository contents.
-
----
-
 ## 🚀 Example Workflow
 
 ### 1️⃣ Update System
@@ -187,48 +154,6 @@ bash -x script-name.sh
 
 Contributions are welcome!
 
-### Steps:
-
-1. 🍴 Fork the repository
-2. 🌱 Create a feature branch
-
-```bash
-git checkout -b feature-name
-```
-
-3. 💾 Commit your changes
-
-```bash
-git commit -m "Add new feature"
-```
-
-4. 📤 Push your branch
-
-```bash
-git push origin feature-name
-```
-
-5. 🔀 Open a Pull Request
-
----
-
-## ⭐ Support
-
-If you find this project useful:
-
-⭐ Star the repository
-
-🐛 Report issues
-
-💡 Suggest new features
-
----
-
-## 📜 License
-
-This project is licensed under the **MIT License**.
-
----
 
 ## 👨‍💻 Author
 
